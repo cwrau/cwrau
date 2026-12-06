@@ -47,11 +47,11 @@ In my free time, and often during work, I'm going to support and contribute to o
 
 #### 🔭 Latest releases I've contributed to
 
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-postgres-exporter-8.3.1](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-postgres-exporter-8.3.1), today) - Prometheus community Helm charts
 - [grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs) ([v0.4.2-nightly.20261206](https://github.com/grapedjuice/ytm-rs/releases/tag/v0.4.2-nightly.20261206), today) - Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.
 - [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) ([nightly-20261206](https://github.com/agent-of-empires/agent-of-empires/releases/tag/nightly-20261206), today) - Manage multiple Claude Code, OpenCode agents from either TUI or Web for easy access on mobile. Also supports Mistral Vibe, Codex CLI, Gemini CLI, Pi.dev, Copilot CLI, Factory Droid Coding.
 - [grafana/helm-charts](https://github.com/grafana/helm-charts) ([beyla-1.16.22](https://github.com/grafana/helm-charts/releases/tag/beyla-1.16.22), today) - 
 - [backnotprop/plannotator](https://github.com/backnotprop/plannotator) ([v0.29.21](https://github.com/backnotprop/plannotator/releases/tag/v0.29.21), today) - The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. 
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-blackbox-exporter-12.1.0](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-blackbox-exporter-12.1.0), today) - Prometheus community Helm charts
 - [we-promise/sure](https://github.com/we-promise/sure) ([v2026.12.4-alpha](https://github.com/we-promise/sure/releases/tag/v2026.12.4-alpha), 2 days ago) - The personal finance app for everyone (by everyone)
 - [databus23/helm-diff](https://github.com/databus23/helm-diff) ([v3.15.16](https://github.com/databus23/helm-diff/releases/tag/v3.15.16), 2 days ago) - A helm plugin that shows a diff explaining what a helm upgrade would change
 - [cwrau/capi-shell-mcp](https://github.com/cwrau/capi-shell-mcp) ([v3.1.0](https://github.com/cwrau/capi-shell-mcp/releases/tag/v3.1.0), 4 days ago) - MCP provider for https://aur.archlinux.org/packages/capi-shell
