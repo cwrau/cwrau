@@ -8,13 +8,13 @@ In my free time, and often during work, I'm going to support and contribute to o
 
 #### 👷 Check out what I'm currently working on
 
-- [cwrau/aoe-plugin-session-cleanup](https://github.com/cwrau/aoe-plugin-session-cleanup) - Agent of Empires plugin: cleans a trashed or deleted session's worktree (build artifacts etc.) per project path list (1 day ago)
-- [cwrau/aoe-plugin-pr-watch-mcp](https://github.com/cwrau/aoe-plugin-pr-watch-mcp) - Persistent GitHub PR / GitLab MR watcher plugin for Agent of Empires: pings your sessions on reviews, CI and merges (3 days ago)
-- [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) - Manage multiple Claude Code, OpenCode agents from either TUI or Web for easy access on mobile. Also supports Mistral Vibe, Codex CLI, Gemini CLI, Pi.dev, Copilot CLI, Factory Droid Coding. (3 days ago)
-- [teutonet/cluster-api-provider-hosted-control-plane](https://github.com/teutonet/cluster-api-provider-hosted-control-plane) - A control plane provider that manages Kubernetes control planes hosted on the management cluster. (3 days ago)
-- [grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs) - Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes. (3 days ago)
-- [cwrau/capi-shell-mcp](https://github.com/cwrau/capi-shell-mcp) - MCP provider for https://aur.archlinux.org/packages/capi-shell (4 days ago)
-- [teutonet/teutonet-helm-charts](https://github.com/teutonet/teutonet-helm-charts) -  (4 days ago)
+- [cwrau/aoe-plugin-session-cleanup](https://github.com/cwrau/aoe-plugin-session-cleanup) - Agent of Empires plugin: cleans a trashed or deleted session's worktree (build artifacts etc.) per project path list (2 days ago)
+- [cwrau/aoe-plugin-pr-watch-mcp](https://github.com/cwrau/aoe-plugin-pr-watch-mcp) - Persistent GitHub PR / GitLab MR watcher plugin for Agent of Empires: pings your sessions on reviews, CI and merges (4 days ago)
+- [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) - Manage multiple Claude Code, OpenCode agents from either TUI or Web for easy access on mobile. Also supports Mistral Vibe, Codex CLI, Gemini CLI, Pi.dev, Copilot CLI, Factory Droid Coding. (4 days ago)
+- [teutonet/cluster-api-provider-hosted-control-plane](https://github.com/teutonet/cluster-api-provider-hosted-control-plane) - A control plane provider that manages Kubernetes control planes hosted on the management cluster. (4 days ago)
+- [grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs) - Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes. (4 days ago)
+- [cwrau/capi-shell-mcp](https://github.com/cwrau/capi-shell-mcp) - MCP provider for https://aur.archlinux.org/packages/capi-shell (5 days ago)
+- [teutonet/teutonet-helm-charts](https://github.com/teutonet/teutonet-helm-charts) -  (5 days ago)
 - [we-promise/sure](https://github.com/we-promise/sure) - The personal finance app for everyone (by everyone) (1 week ago)
 - [cwrau/aur-packages](https://github.com/cwrau/aur-packages) -  (2 weeks ago)
 - [cwrau/aoe-plugin-usage-badge](https://github.com/cwrau/aoe-plugin-usage-badge) - Agent of Empires plugin: Claude Code usage limits in the status bar, plus each session's estimated share in its composer (1 month ago)
@@ -47,29 +47,29 @@ In my free time, and often during work, I'm going to support and contribute to o
 
 #### 🔭 Latest releases I've contributed to
 
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-postgres-exporter-8.3.1](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-postgres-exporter-8.3.1), today) - Prometheus community Helm charts
-- [grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs) ([v0.4.2-nightly.20261206](https://github.com/grapedjuice/ytm-rs/releases/tag/v0.4.2-nightly.20261206), today) - Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.
-- [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) ([nightly-20261206](https://github.com/agent-of-empires/agent-of-empires/releases/tag/nightly-20261206), today) - Manage multiple Claude Code, OpenCode agents from either TUI or Web for easy access on mobile. Also supports Mistral Vibe, Codex CLI, Gemini CLI, Pi.dev, Copilot CLI, Factory Droid Coding.
-- [grafana/helm-charts](https://github.com/grafana/helm-charts) ([beyla-1.16.22](https://github.com/grafana/helm-charts/releases/tag/beyla-1.16.22), today) - 
-- [backnotprop/plannotator](https://github.com/backnotprop/plannotator) ([v0.29.21](https://github.com/backnotprop/plannotator/releases/tag/v0.29.21), today) - The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. 
-- [we-promise/sure](https://github.com/we-promise/sure) ([v2026.12.4-alpha](https://github.com/we-promise/sure/releases/tag/v2026.12.4-alpha), 2 days ago) - The personal finance app for everyone (by everyone)
-- [databus23/helm-diff](https://github.com/databus23/helm-diff) ([v3.15.16](https://github.com/databus23/helm-diff/releases/tag/v3.15.16), 2 days ago) - A helm plugin that shows a diff explaining what a helm upgrade would change
-- [cwrau/capi-shell-mcp](https://github.com/cwrau/capi-shell-mcp) ([v3.1.0](https://github.com/cwrau/capi-shell-mcp/releases/tag/v3.1.0), 4 days ago) - MCP provider for https://aur.archlinux.org/packages/capi-shell
-- [telepresenceio/telepresence](https://github.com/telepresenceio/telepresence) ([v2.34.1](https://github.com/telepresenceio/telepresence/releases/tag/v2.34.1), 4 days ago) - Local development against a remote Kubernetes or OpenShift cluster
-- [fluxcd/helm-controller](https://github.com/fluxcd/helm-controller) ([v1.7.2](https://github.com/fluxcd/helm-controller/releases/tag/v1.7.2), 2 weeks ago) - The GitOps Toolkit Helm reconciler, for declarative Helming
+- [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) ([v0.12.2-rc.1](https://github.com/DeusData/codebase-memory-mcp/releases/tag/v0.12.2-rc.1), today) - Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-postgres-exporter-8.3.1](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-postgres-exporter-8.3.1), 1 day ago) - Prometheus community Helm charts
+- [grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs) ([v0.4.2-nightly.20261206](https://github.com/grapedjuice/ytm-rs/releases/tag/v0.4.2-nightly.20261206), 1 day ago) - Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.
+- [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) ([nightly-20261206](https://github.com/agent-of-empires/agent-of-empires/releases/tag/nightly-20261206), 1 day ago) - Manage multiple Claude Code, OpenCode agents from either TUI or Web for easy access on mobile. Also supports Mistral Vibe, Codex CLI, Gemini CLI, Pi.dev, Copilot CLI, Factory Droid Coding.
+- [grafana/helm-charts](https://github.com/grafana/helm-charts) ([beyla-1.16.22](https://github.com/grafana/helm-charts/releases/tag/beyla-1.16.22), 1 day ago) - 
+- [backnotprop/plannotator](https://github.com/backnotprop/plannotator) ([v0.29.21](https://github.com/backnotprop/plannotator/releases/tag/v0.29.21), 1 day ago) - The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. 
+- [we-promise/sure](https://github.com/we-promise/sure) ([v2026.12.4-alpha](https://github.com/we-promise/sure/releases/tag/v2026.12.4-alpha), 3 days ago) - The personal finance app for everyone (by everyone)
+- [databus23/helm-diff](https://github.com/databus23/helm-diff) ([v3.15.16](https://github.com/databus23/helm-diff/releases/tag/v3.15.16), 3 days ago) - A helm plugin that shows a diff explaining what a helm upgrade would change
+- [cwrau/capi-shell-mcp](https://github.com/cwrau/capi-shell-mcp) ([v3.1.0](https://github.com/cwrau/capi-shell-mcp/releases/tag/v3.1.0), 5 days ago) - MCP provider for https://aur.archlinux.org/packages/capi-shell
+- [telepresenceio/telepresence](https://github.com/telepresenceio/telepresence) ([v2.34.1](https://github.com/telepresenceio/telepresence/releases/tag/v2.34.1), 5 days ago) - Local development against a remote Kubernetes or OpenShift cluster
 
 #### 🔨 My recent Pull Requests
 
-- [feat(mcp): switch AoE-owned MCP servers on and off per profile, project and session](https://github.com/agent-of-empires/agent-of-empires/pull/6612) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (1 day ago)
-- [feat(mcp): scope each session's aoe tools by an mcp.access level](https://github.com/agent-of-empires/agent-of-empires/pull/6611) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (1 day ago)
-- [feat(mcp): log in to OAuth-protected MCP servers](https://github.com/agent-of-empires/agent-of-empires/pull/6610) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (1 day ago)
-- [fix(web): group consecutive tool calls and thinking together](https://github.com/agent-of-empires/agent-of-empires/pull/6587) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (1 day ago)
-- [fix(web): remove focus highlight from agent pane and composer](https://github.com/agent-of-empires/agent-of-empires/pull/6586) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (1 day ago)
-- [fix(server): report an update command that works with update checks off](https://github.com/agent-of-empires/agent-of-empires/pull/6538) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (3 days ago)
-- [Playback: Keep the screen on works on Linux X11 window managers](https://github.com/grapedjuice/ytm-rs/pull/653) on [grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs) (3 days ago)
-- [feat(mcp): give sessions the aoe server with a scoped credential](https://github.com/agent-of-empires/agent-of-empires/pull/6507) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (4 days ago)
-- [fix(web): add a Retry button when diff file contents fail to load](https://github.com/agent-of-empires/agent-of-empires/pull/6486) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (4 days ago)
-- [fix(acp): continue the interrupted prompt after an account failover](https://github.com/agent-of-empires/agent-of-empires/pull/6464) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (4 days ago)
+- [feat(mcp): switch AoE-owned MCP servers on and off per profile, project and session](https://github.com/agent-of-empires/agent-of-empires/pull/6612) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (2 days ago)
+- [feat(mcp): scope each session's aoe tools by an mcp.access level](https://github.com/agent-of-empires/agent-of-empires/pull/6611) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (2 days ago)
+- [feat(mcp): log in to OAuth-protected MCP servers](https://github.com/agent-of-empires/agent-of-empires/pull/6610) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (2 days ago)
+- [fix(web): group consecutive tool calls and thinking together](https://github.com/agent-of-empires/agent-of-empires/pull/6587) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (2 days ago)
+- [fix(web): remove focus highlight from agent pane and composer](https://github.com/agent-of-empires/agent-of-empires/pull/6586) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (2 days ago)
+- [fix(server): report an update command that works with update checks off](https://github.com/agent-of-empires/agent-of-empires/pull/6538) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (4 days ago)
+- [Playback: Keep the screen on works on Linux X11 window managers](https://github.com/grapedjuice/ytm-rs/pull/653) on [grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs) (4 days ago)
+- [feat(mcp): give sessions the aoe server with a scoped credential](https://github.com/agent-of-empires/agent-of-empires/pull/6507) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (5 days ago)
+- [fix(web): add a Retry button when diff file contents fail to load](https://github.com/agent-of-empires/agent-of-empires/pull/6486) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (5 days ago)
+- [fix(acp): continue the interrupted prompt after an account failover](https://github.com/agent-of-empires/agent-of-empires/pull/6464) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (5 days ago)
 
 #### 📓 Gists I wrote
 
@@ -81,7 +81,7 @@ In my free time, and often during work, I'm going to support and contribute to o
 
 #### ⭐ Recent Stars
 
-- [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) - f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. (1 day ago)
+- [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) - f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. (2 days ago)
 - [makerspet/oomwoo](https://github.com/makerspet/oomwoo) - Open-source vacuum robot cleaner (1 month ago)
 - [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) - Manage multiple Claude Code, OpenCode agents from either TUI or Web for easy access on mobile. Also supports Mistral Vibe, Codex CLI, Gemini CLI, Pi.dev, Copilot CLI, Factory Droid Coding. (4 months ago)
 - [carmaa/inception](https://github.com/carmaa/inception) - Inception is a physical memory manipulation and hacking tool exploiting PCI-based DMA. The tool can attack over FireWire, Thunderbolt, ExpressCard, PC Card and any other PCI/PCIe interfaces. (7 months ago)
