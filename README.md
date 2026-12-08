@@ -8,15 +8,15 @@ In my free time, and often during work, I'm going to support and contribute to o
 
 #### 👷 Check out what I'm currently working on
 
-- [teutonet/teutonet-helm-charts](https://github.com/teutonet/teutonet-helm-charts) -  (1 day ago)
-- [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) - Manage multiple Claude Code, OpenCode agents from either TUI or Web for easy access on mobile. Also supports Mistral Vibe, Codex CLI, Gemini CLI, Pi.dev, Copilot CLI, Factory Droid Coding. (1 day ago)
+- [cwrau/aur-packages](https://github.com/cwrau/aur-packages) -  (today)
+- [teutonet/teutonet-helm-charts](https://github.com/teutonet/teutonet-helm-charts) -  (today)
+- [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) - Manage multiple Claude Code, OpenCode agents from either TUI or Web for easy access on mobile. Also supports Mistral Vibe, Codex CLI, Gemini CLI, Pi.dev, Copilot CLI, Factory Droid Coding. (today)
+- [teutonet/cluster-api-provider-hosted-control-plane](https://github.com/teutonet/cluster-api-provider-hosted-control-plane) - A control plane provider that manages Kubernetes control planes hosted on the management cluster. (today)
+- [cwrau/capi-shell-mcp](https://github.com/cwrau/capi-shell-mcp) - MCP provider for https://aur.archlinux.org/packages/capi-shell (today)
 - [cwrau/aoe-plugin-session-cleanup](https://github.com/cwrau/aoe-plugin-session-cleanup) - Agent of Empires plugin: cleans a trashed or deleted session's worktree (build artifacts etc.) per project path list (3 days ago)
-- [teutonet/cluster-api-provider-hosted-control-plane](https://github.com/teutonet/cluster-api-provider-hosted-control-plane) - A control plane provider that manages Kubernetes control planes hosted on the management cluster. (5 days ago)
-- [cwrau/aoe-plugin-pr-watch-mcp](https://github.com/cwrau/aoe-plugin-pr-watch-mcp) - Persistent GitHub PR / GitLab MR watcher plugin for Agent of Empires: pings your sessions on reviews, CI and merges (5 days ago)
 - [grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs) - Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes. (5 days ago)
-- [cwrau/capi-shell-mcp](https://github.com/cwrau/capi-shell-mcp) - MCP provider for https://aur.archlinux.org/packages/capi-shell (6 days ago)
+- [cwrau/aoe-plugin-pr-watch-mcp](https://github.com/cwrau/aoe-plugin-pr-watch-mcp) - Persistent GitHub PR / GitLab MR watcher plugin for Agent of Empires: pings your sessions on reviews, CI and merges (5 days ago)
 - [we-promise/sure](https://github.com/we-promise/sure) - The personal finance app for everyone (by everyone) (1 week ago)
-- [cwrau/aur-packages](https://github.com/cwrau/aur-packages) -  (2 weeks ago)
 - [cwrau/aoe-plugin-usage-badge](https://github.com/cwrau/aoe-plugin-usage-badge) - Agent of Empires plugin: Claude Code usage limits in the status bar, plus each session's estimated share in its composer (1 month ago)
 
 #### 🌱 My latest projects
@@ -47,12 +47,12 @@ In my free time, and often during work, I'm going to support and contribute to o
 
 #### 🔭 Latest releases I've contributed to
 
+- [backnotprop/plannotator](https://github.com/backnotprop/plannotator) ([v0.29.26](https://github.com/backnotprop/plannotator/releases/tag/v0.29.26), today) - The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. 
+- [teutonet/teutonet-helm-charts](https://github.com/teutonet/teutonet-helm-charts) ([t8s-cluster-v9.16.0](https://github.com/teutonet/teutonet-helm-charts/releases/tag/t8s-cluster-v9.16.0), today) - 
 - [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-yet-another-cloudwatch-exporter-0.52.0](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-yet-another-cloudwatch-exporter-0.52.0), today) - Prometheus community Helm charts
-- [backnotprop/plannotator](https://github.com/backnotprop/plannotator) ([v0.29.24](https://github.com/backnotprop/plannotator/releases/tag/v0.29.24), today) - The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. 
 - [grafana/helm-charts](https://github.com/grafana/helm-charts) ([cloudcost-exporter-1.1.20](https://github.com/grafana/helm-charts/releases/tag/cloudcost-exporter-1.1.20), 1 day ago) - 
 - [grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs) ([v0.4.2-nightly.20261207](https://github.com/grapedjuice/ytm-rs/releases/tag/v0.4.2-nightly.20261207), 1 day ago) - Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.
 - [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) ([nightly-20261207](https://github.com/agent-of-empires/agent-of-empires/releases/tag/nightly-20261207), 1 day ago) - Manage multiple Claude Code, OpenCode agents from either TUI or Web for easy access on mobile. Also supports Mistral Vibe, Codex CLI, Gemini CLI, Pi.dev, Copilot CLI, Factory Droid Coding.
-- [teutonet/teutonet-helm-charts](https://github.com/teutonet/teutonet-helm-charts) ([base-cluster-v13.2.0](https://github.com/teutonet/teutonet-helm-charts/releases/tag/base-cluster-v13.2.0), 1 day ago) - 
 - [OT-CONTAINER-KIT/redis-operator](https://github.com/OT-CONTAINER-KIT/redis-operator) ([v0.28.0](https://github.com/OT-CONTAINER-KIT/redis-operator/releases/tag/v0.28.0), 1 day ago) - A golang based redis operator that will make/oversee Redis standalone/cluster/replication/ sentinel mode setup on top of the Kubernetes.
 - [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) ([v0.12.2-rc.1](https://github.com/DeusData/codebase-memory-mcp/releases/tag/v0.12.2-rc.1), 1 day ago) - Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.
 - [we-promise/sure](https://github.com/we-promise/sure) ([v2026.12.4-alpha](https://github.com/we-promise/sure/releases/tag/v2026.12.4-alpha), 4 days ago) - The personal finance app for everyone (by everyone)
@@ -60,16 +60,16 @@ In my free time, and often during work, I'm going to support and contribute to o
 
 #### 🔨 My recent Pull Requests
 
+- [feat(web): add a Last activity sort to the shared sidebar view](https://github.com/agent-of-empires/agent-of-empires/pull/6723) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (today)
+- [fix(mcp): refuse a rejected token when no refresh token exists and report an unreadable login store](https://github.com/agent-of-empires/agent-of-empires/pull/6712) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (today)
+- [fix(t8s-cluster): retry failed kube-proxy removal upgrades](https://github.com/teutonet/teutonet-helm-charts/pull/2683) on [teutonet/teutonet-helm-charts](https://github.com/teutonet/teutonet-helm-charts) (today)
+- [feat(t8s-cluster): verify kubelet certs on the apiserver](https://github.com/teutonet/teutonet-helm-charts/pull/2682) on [teutonet/teutonet-helm-charts](https://github.com/teutonet/teutonet-helm-charts) (today)
 - [fix(acp): clear the agent entry name when an account swap changes the tool](https://github.com/agent-of-empires/agent-of-empires/pull/6674) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (1 day ago)
 - [feat(base-cluster): generate the flux GPG key with the minimal gnupg image](https://github.com/teutonet/teutonet-helm-charts/pull/2678) on [teutonet/teutonet-helm-charts](https://github.com/teutonet/teutonet-helm-charts) (1 day ago)
 - [feat(gnupg): add minimal gnupg image](https://github.com/teutonet/oci-images/pull/492) on [teutonet/oci-images](https://github.com/teutonet/oci-images) (1 day ago)
 - [feat!: update dependencies, replace S3 and registry clients and release from GitHub](https://github.com/teutonet/oci-registry/pull/1) on [teutonet/oci-registry](https://github.com/teutonet/oci-registry) (1 day ago)
 - [feat(oci-registry): use the teutonet fork image](https://github.com/teutonet/teutonet-helm-charts/pull/2677) on [teutonet/teutonet-helm-charts](https://github.com/teutonet/teutonet-helm-charts) (1 day ago)
 - [fix(acp): let custom agents inherit base adapter MCP credential refs](https://github.com/agent-of-empires/agent-of-empires/pull/6660) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (1 day ago)
-- [fix(ci): do not retry registry scans on denied authentication](https://github.com/teutonet/teutonet-helm-charts/pull/2676) on [teutonet/teutonet-helm-charts](https://github.com/teutonet/teutonet-helm-charts) (1 day ago)
-- [fix(t8s-cluster): clean up leftovers of the kube-proxy removal](https://github.com/teutonet/teutonet-helm-charts/pull/2675) on [teutonet/teutonet-helm-charts](https://github.com/teutonet/teutonet-helm-charts) (1 day ago)
-- [ci(release-please): pretty-print the manifest to reduce merge conflicts](https://github.com/teutonet/teutonet-helm-charts/pull/2671) on [teutonet/teutonet-helm-charts](https://github.com/teutonet/teutonet-helm-charts) (1 day ago)
-- [fix(ci): skip PR labeling when no chart changed](https://github.com/teutonet/teutonet-helm-charts/pull/2670) on [teutonet/teutonet-helm-charts](https://github.com/teutonet/teutonet-helm-charts) (1 day ago)
 
 #### 📓 Gists I wrote
 
