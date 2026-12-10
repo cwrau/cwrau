@@ -47,19 +47,20 @@ In my free time, and often during work, I'm going to support and contribute to o
 
 #### 🔭 Latest releases I've contributed to
 
+- [grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs) ([v0.4.2-nightly.20261210](https://github.com/grapedjuice/ytm-rs/releases/tag/v0.4.2-nightly.20261210), today) - Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.
+- [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) ([nightly-20261210](https://github.com/agent-of-empires/agent-of-empires/releases/tag/nightly-20261210), today) - Manage multiple Claude Code, OpenCode agents from either TUI or Web for easy access on mobile. Also supports Mistral Vibe, Codex CLI, Gemini CLI, Pi.dev, Copilot CLI, Factory Droid Coding.
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-adapter-5.4.3](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-adapter-5.4.3), today) - Prometheus community Helm charts
+- [grafana/helm-charts](https://github.com/grafana/helm-charts) ([helm-k6-operator-4.8.0](https://github.com/grafana/helm-charts/releases/tag/helm-k6-operator-4.8.0), today) - 
+- [fluxcd/helm-controller](https://github.com/fluxcd/helm-controller) ([v1.7.3](https://github.com/fluxcd/helm-controller/releases/tag/v1.7.3), today) - The GitOps Toolkit Helm reconciler, for declarative Helming
 - [we-promise/sure](https://github.com/we-promise/sure) ([v2026.12.9](https://github.com/we-promise/sure/releases/tag/v2026.12.9), today) - The personal finance app for everyone (by everyone)
-- [grafana/helm-charts](https://github.com/grafana/helm-charts) ([alloy-1.16.1](https://github.com/grafana/helm-charts/releases/tag/alloy-1.16.1), today) - 
 - [backnotprop/plannotator](https://github.com/backnotprop/plannotator) ([v0.29.27](https://github.com/backnotprop/plannotator/releases/tag/v0.29.27), 1 day ago) - The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. 
-- [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) ([nightly-20261209](https://github.com/agent-of-empires/agent-of-empires/releases/tag/nightly-20261209), 1 day ago) - Manage multiple Claude Code, OpenCode agents from either TUI or Web for easy access on mobile. Also supports Mistral Vibe, Codex CLI, Gemini CLI, Pi.dev, Copilot CLI, Factory Droid Coding.
 - [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) ([v0.13.0](https://github.com/DeusData/codebase-memory-mcp/releases/tag/v0.13.0), 1 day ago) - Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.
-- [grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs) ([v0.4.2-nightly.20261209.2](https://github.com/grapedjuice/ytm-rs/releases/tag/v0.4.2-nightly.20261209.2), 1 day ago) - Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.
 - [teutonet/oci-images](https://github.com/teutonet/oci-images) ([gnupg-v1.0.0](https://github.com/teutonet/oci-images/releases/tag/gnupg-v1.0.0), 1 day ago) - 
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-94.6.0](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-94.6.0), 2 days ago) - Prometheus community Helm charts
 - [teutonet/teutonet-helm-charts](https://github.com/teutonet/teutonet-helm-charts) ([t8s-cluster-v9.16.0](https://github.com/teutonet/teutonet-helm-charts/releases/tag/t8s-cluster-v9.16.0), 2 days ago) - 
-- [OT-CONTAINER-KIT/redis-operator](https://github.com/OT-CONTAINER-KIT/redis-operator) ([v0.28.0](https://github.com/OT-CONTAINER-KIT/redis-operator/releases/tag/v0.28.0), 3 days ago) - A golang based redis operator that will make/oversee Redis standalone/cluster/replication/ sentinel mode setup on top of the Kubernetes.
 
 #### 🔨 My recent Pull Requests
 
+- [fix(tui): clear the registry error once the project registry reads again](https://github.com/agent-of-empires/agent-of-empires/pull/6797) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (today)
 - [fix(web): preselect scratch when adding from the Scratch group header](https://github.com/agent-of-empires/agent-of-empires/pull/6779) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (1 day ago)
 - [feat(mcp): let sessions ask their user for access, links, adoption and searches](https://github.com/agent-of-empires/agent-of-empires/pull/6767) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (1 day ago)
 - [fix(acp): stop warning that pi cannot take MCP servers](https://github.com/agent-of-empires/agent-of-empires/pull/6764) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (1 day ago)
@@ -69,7 +70,6 @@ In my free time, and often during work, I'm going to support and contribute to o
 - [feat: use ListenerSets on a shared default gateway](https://github.com/teutonet/cluster-api-provider-hosted-control-plane/pull/356) on [teutonet/cluster-api-provider-hosted-control-plane](https://github.com/teutonet/cluster-api-provider-hosted-control-plane) (1 day ago)
 - [fix(web): send attachment-only prompt on desktop Enter](https://github.com/agent-of-empires/agent-of-empires/pull/6759) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (1 day ago)
 - [fix(web): let composer footer buttons use the full width and wrap actions below](https://github.com/agent-of-empires/agent-of-empires/pull/6755) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (2 days ago)
-- [feat(web): add a Last activity sort to the shared sidebar view](https://github.com/agent-of-empires/agent-of-empires/pull/6723) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (2 days ago)
 
 #### 📓 Gists I wrote
 
