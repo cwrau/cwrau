@@ -8,19 +8,20 @@ In my free time, and often during work, I'm going to support and contribute to o
 
 #### 👷 Check out what I'm currently working on
 
-- [teutonet/teutonet-helm-charts](https://github.com/teutonet/teutonet-helm-charts) -  (1 day ago)
-- [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) - Manage multiple Claude Code, OpenCode agents from either TUI or Web for easy access on mobile. Also supports Mistral Vibe, Codex CLI, Gemini CLI, Pi.dev, Copilot CLI, Factory Droid Coding. (1 day ago)
-- [cwrau/aoe-plugin-gatekeeper](https://github.com/cwrau/aoe-plugin-gatekeeper) - AoE plugin that routes a sandboxed session's MCP servers through gatekeeper-mcp and shows its approvals in AoE (2 days ago)
-- [cwrau/gatekeeper-mcp](https://github.com/cwrau/gatekeeper-mcp) - Host-side MCP server: a sandboxed coding agent commits, pushes and opens PRs without holding credentials (3 days ago)
-- [cwrau/capi-shell-mcp](https://github.com/cwrau/capi-shell-mcp) - MCP provider for https://aur.archlinux.org/packages/capi-shell (3 days ago)
-- [cwrau/aoe-plugin-session-cleanup](https://github.com/cwrau/aoe-plugin-session-cleanup) - Agent of Empires plugin: cleans a trashed or deleted session's worktree (build artifacts etc.) per project path list (3 days ago)
-- [cwrau/aoe-plugin-usage-badge](https://github.com/cwrau/aoe-plugin-usage-badge) - Agent of Empires plugin: Claude Code usage limits in the status bar, plus each session's estimated share in its composer (3 days ago)
-- [cwrau/aoe-plugin-pr-watch-mcp](https://github.com/cwrau/aoe-plugin-pr-watch-mcp) - Persistent GitHub PR / GitLab MR watcher plugin for Agent of Empires: pings your sessions on reviews, CI and merges (6 days ago)
-- [teutonet/oci-images](https://github.com/teutonet/oci-images) -  (6 days ago)
-- [teutonet/cluster-api-provider-hosted-control-plane](https://github.com/teutonet/cluster-api-provider-hosted-control-plane) - A control plane provider that manages Kubernetes control planes hosted on the management cluster. (1 week ago)
+- [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) - Manage multiple Claude Code, OpenCode agents from either TUI or Web for easy access on mobile. Also supports Mistral Vibe, Codex CLI, Gemini CLI, Pi.dev, Copilot CLI, Factory Droid Coding. (today)
+- [cwrau/aoe-plugin-wakeup](https://github.com/cwrau/aoe-plugin-wakeup) - Persistent, reboot-safe scheduled messages to Agent of Empires sessions, served as an MCP server by an aoe plugin (today)
+- [teutonet/teutonet-helm-charts](https://github.com/teutonet/teutonet-helm-charts) -  (2 days ago)
+- [cwrau/aoe-plugin-gatekeeper](https://github.com/cwrau/aoe-plugin-gatekeeper) - AoE plugin that routes a sandboxed session's MCP servers through gatekeeper-mcp and shows its approvals in AoE (3 days ago)
+- [cwrau/gatekeeper-mcp](https://github.com/cwrau/gatekeeper-mcp) - Host-side MCP server: a sandboxed coding agent commits, pushes and opens PRs without holding credentials (4 days ago)
+- [cwrau/capi-shell-mcp](https://github.com/cwrau/capi-shell-mcp) - MCP provider for https://aur.archlinux.org/packages/capi-shell (4 days ago)
+- [cwrau/aoe-plugin-session-cleanup](https://github.com/cwrau/aoe-plugin-session-cleanup) - Agent of Empires plugin: cleans a trashed or deleted session's worktree (build artifacts etc.) per project path list (4 days ago)
+- [cwrau/aoe-plugin-usage-badge](https://github.com/cwrau/aoe-plugin-usage-badge) - Agent of Empires plugin: Claude Code usage limits in the status bar, plus each session's estimated share in its composer (4 days ago)
+- [cwrau/aoe-plugin-pr-watch-mcp](https://github.com/cwrau/aoe-plugin-pr-watch-mcp) - Persistent GitHub PR / GitLab MR watcher plugin for Agent of Empires: pings your sessions on reviews, CI and merges (1 week ago)
+- [teutonet/oci-images](https://github.com/teutonet/oci-images) -  (1 week ago)
 
 #### 🌱 My latest projects
 
+- [cwrau/aoe-plugin-wakeup](https://github.com/cwrau/aoe-plugin-wakeup) - Persistent, reboot-safe scheduled messages to Agent of Empires sessions, served as an MCP server by an aoe plugin
 - [cwrau/gatekeeper-mcp](https://github.com/cwrau/gatekeeper-mcp) - Host-side MCP server: a sandboxed coding agent commits, pushes and opens PRs without holding credentials
 - [cwrau/aoe-plugin-gatekeeper](https://github.com/cwrau/aoe-plugin-gatekeeper) - AoE plugin that routes a sandboxed session's MCP servers through gatekeeper-mcp and shows its approvals in AoE
 - [cwrau/aoe-plugin-usage-badge](https://github.com/cwrau/aoe-plugin-usage-badge) - Agent of Empires plugin: Claude Code usage limits in the status bar, plus each session's estimated share in its composer
@@ -30,7 +31,6 @@ In my free time, and often during work, I'm going to support and contribute to o
 - [cwrau/teamsite](https://github.com/cwrau/teamsite) - 
 - [cwrau/git-Schulung-fork](https://github.com/cwrau/git-Schulung-fork) - temp-repo für schulungszwecke
 - [cwrau/git-schulung](https://github.com/cwrau/git-schulung) - 
-- [cwrau/scs-kaas-api](https://github.com/cwrau/scs-kaas-api) - 
 
 #### 🍴 My recent forks
 
@@ -47,29 +47,29 @@ In my free time, and often during work, I'm going to support and contribute to o
 
 #### 🔭 Latest releases I've contributed to
 
-- [backnotprop/plannotator](https://github.com/backnotprop/plannotator) ([v0.29.33](https://github.com/backnotprop/plannotator/releases/tag/v0.29.33), today) - The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. 
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-operator-crds-34.0.0](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-operator-crds-34.0.0), today) - Prometheus community Helm charts
-- [grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs) ([v0.4.3-nightly.20261214](https://github.com/grapedjuice/ytm-rs/releases/tag/v0.4.3-nightly.20261214), 1 day ago) - Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.
-- [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) ([nightly-20261213](https://github.com/agent-of-empires/agent-of-empires/releases/tag/nightly-20261213), 2 days ago) - Manage multiple Claude Code, OpenCode agents from either TUI or Web for easy access on mobile. Also supports Mistral Vibe, Codex CLI, Gemini CLI, Pi.dev, Copilot CLI, Factory Droid Coding.
-- [cwrau/aoe-plugin-session-cleanup](https://github.com/cwrau/aoe-plugin-session-cleanup) ([v0.1.1](https://github.com/cwrau/aoe-plugin-session-cleanup/releases/tag/v0.1.1), 3 days ago) - Agent of Empires plugin: cleans a trashed or deleted session's worktree (build artifacts etc.) per project path list
-- [we-promise/sure](https://github.com/we-promise/sure) ([v2026.12.11-alpha](https://github.com/we-promise/sure/releases/tag/v2026.12.11-alpha), 4 days ago) - The personal finance app for everyone (by everyone)
-- [fluxcd/helm-controller](https://github.com/fluxcd/helm-controller) ([v1.7.3](https://github.com/fluxcd/helm-controller/releases/tag/v1.7.3), 5 days ago) - The GitOps Toolkit Helm reconciler, for declarative Helming
-- [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) ([v0.13.0](https://github.com/DeusData/codebase-memory-mcp/releases/tag/v0.13.0), 6 days ago) - Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.
-- [teutonet/oci-images](https://github.com/teutonet/oci-images) ([gnupg-v1.0.0](https://github.com/teutonet/oci-images/releases/tag/gnupg-v1.0.0), 6 days ago) - 
+- [backnotprop/plannotator](https://github.com/backnotprop/plannotator) ([v0.29.35](https://github.com/backnotprop/plannotator/releases/tag/v0.29.35), today) - The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. 
+- [grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs) ([v0.4.3-nightly.20261215](https://github.com/grapedjuice/ytm-rs/releases/tag/v0.4.3-nightly.20261215), today) - Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.3.0](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.3.0), today) - Prometheus community Helm charts
+- [we-promise/sure](https://github.com/we-promise/sure) ([v2026.12.15-alpha](https://github.com/we-promise/sure/releases/tag/v2026.12.15-alpha), 1 day ago) - The personal finance app for everyone (by everyone)
+- [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) ([nightly-20261213](https://github.com/agent-of-empires/agent-of-empires/releases/tag/nightly-20261213), 3 days ago) - Manage multiple Claude Code, OpenCode agents from either TUI or Web for easy access on mobile. Also supports Mistral Vibe, Codex CLI, Gemini CLI, Pi.dev, Copilot CLI, Factory Droid Coding.
+- [cwrau/aoe-plugin-session-cleanup](https://github.com/cwrau/aoe-plugin-session-cleanup) ([v0.1.1](https://github.com/cwrau/aoe-plugin-session-cleanup/releases/tag/v0.1.1), 4 days ago) - Agent of Empires plugin: cleans a trashed or deleted session's worktree (build artifacts etc.) per project path list
+- [fluxcd/helm-controller](https://github.com/fluxcd/helm-controller) ([v1.7.3](https://github.com/fluxcd/helm-controller/releases/tag/v1.7.3), 6 days ago) - The GitOps Toolkit Helm reconciler, for declarative Helming
+- [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) ([v0.13.0](https://github.com/DeusData/codebase-memory-mcp/releases/tag/v0.13.0), 1 week ago) - Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.
+- [teutonet/oci-images](https://github.com/teutonet/oci-images) ([gnupg-v1.0.0](https://github.com/teutonet/oci-images/releases/tag/gnupg-v1.0.0), 1 week ago) - 
 - [teutonet/teutonet-helm-charts](https://github.com/teutonet/teutonet-helm-charts) ([t8s-cluster-v9.16.0](https://github.com/teutonet/teutonet-helm-charts/releases/tag/t8s-cluster-v9.16.0), 1 week ago) - 
 
 #### 🔨 My recent Pull Requests
 
-- [fix(plugin-api): keep a message key and a kept message only once saved](https://github.com/agent-of-empires/agent-of-empires/pull/7004) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (1 day ago)
-- [docs(base-cluster): bootstrap with client-side apply so flux can prune removed fields](https://github.com/teutonet/teutonet-helm-charts/pull/2691) on [teutonet/teutonet-helm-charts](https://github.com/teutonet/teutonet-helm-charts) (1 day ago)
-- [feat(plugin-api): de-duplicate sessions.message.send with an idempotency key](https://github.com/agent-of-empires/agent-of-empires/pull/6922) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (2 days ago)
-- [feat(mcp): let plugin tools ask the calling session's user](https://github.com/agent-of-empires/agent-of-empires/pull/6921) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (3 days ago)
-- [feat: show the pending and actions counts as status-bar chips while above zero](https://github.com/cwrau/aoe-plugin-gatekeeper/pull/12) on [cwrau/aoe-plugin-gatekeeper](https://github.com/cwrau/aoe-plugin-gatekeeper) (3 days ago)
-- [feat: show gatekeeper's human actions read-only with a header chip and a list on the approvals page](https://github.com/cwrau/aoe-plugin-gatekeeper/pull/11) on [cwrau/aoe-plugin-gatekeeper](https://github.com/cwrau/aoe-plugin-gatekeeper) (3 days ago)
-- [feat(approval)!: human action kind with notifications, events and login-protected pages](https://github.com/cwrau/gatekeeper-mcp/pull/8) on [cwrau/gatekeeper-mcp](https://github.com/cwrau/gatekeeper-mcp) (3 days ago)
-- [feat: open gatekeeper's page from the approvals page in one click via openUrl](https://github.com/cwrau/aoe-plugin-gatekeeper/pull/10) on [cwrau/aoe-plugin-gatekeeper](https://github.com/cwrau/aoe-plugin-gatekeeper) (3 days ago)
-- [build(go): drop go.work, run golangci-lint via go tool, fail CI on a dirty tree after check](https://github.com/cwrau/aoe-plugin-session-cleanup/pull/14) on [cwrau/aoe-plugin-session-cleanup](https://github.com/cwrau/aoe-plugin-session-cleanup) (3 days ago)
-- [fix(release): let release-please comment on and label the release PR, allow publishing an existing tag](https://github.com/cwrau/aoe-plugin-session-cleanup/pull/12) on [cwrau/aoe-plugin-session-cleanup](https://github.com/cwrau/aoe-plugin-session-cleanup) (3 days ago)
+- [fix!: require plugin API 46, where the host's plugin prompt now lives](https://github.com/cwrau/aoe-plugin-wakeup/pull/5) on [cwrau/aoe-plugin-wakeup](https://github.com/cwrau/aoe-plugin-wakeup) (today)
+- [feat(web): give every tool input and output field its own card](https://github.com/agent-of-empires/agent-of-empires/pull/7078) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (1 day ago)
+- [feat(acp): declare the MCP title separator on the agent profile](https://github.com/agent-of-empires/agent-of-empires/pull/7075) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (1 day ago)
+- [fix(web): make phone header links tappable, fold plugin items into +N](https://github.com/agent-of-empires/agent-of-empires/pull/7070) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (1 day ago)
+- [feat(web): render tool inputs and outputs by what they hold](https://github.com/agent-of-empires/agent-of-empires/pull/7048) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (1 day ago)
+- [fix(plugin-api): keep a message key and a kept message only once saved](https://github.com/agent-of-empires/agent-of-empires/pull/7004) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (2 days ago)
+- [docs(base-cluster): bootstrap with client-side apply so flux can prune removed fields](https://github.com/teutonet/teutonet-helm-charts/pull/2691) on [teutonet/teutonet-helm-charts](https://github.com/teutonet/teutonet-helm-charts) (2 days ago)
+- [feat(plugin-api): de-duplicate sessions.message.send with an idempotency key](https://github.com/agent-of-empires/agent-of-empires/pull/6922) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (3 days ago)
+- [feat(mcp): let plugin tools ask the calling session's user](https://github.com/agent-of-empires/agent-of-empires/pull/6921) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (4 days ago)
+- [feat: show the pending and actions counts as status-bar chips while above zero](https://github.com/cwrau/aoe-plugin-gatekeeper/pull/12) on [cwrau/aoe-plugin-gatekeeper](https://github.com/cwrau/aoe-plugin-gatekeeper) (4 days ago)
 
 #### 📓 Gists I wrote
 
