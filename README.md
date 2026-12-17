@@ -47,9 +47,9 @@ In my free time, and often during work, I'm going to support and contribute to o
 
 #### 🔭 Latest releases I've contributed to
 
+- [backnotprop/plannotator](https://github.com/backnotprop/plannotator) ([v0.29.38](https://github.com/backnotprop/plannotator/releases/tag/v0.29.38), today) - The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. 
 - [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.5.0](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.5.0), today) - Prometheus community Helm charts
 - [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) ([v1.29.0](https://github.com/agent-of-empires/agent-of-empires/releases/tag/v1.29.0), 1 day ago) - Manage multiple Claude Code, OpenCode agents from either TUI or Web for easy access on mobile. Also supports Mistral Vibe, Codex CLI, Gemini CLI, Pi.dev, Copilot CLI, Factory Droid Coding.
-- [backnotprop/plannotator](https://github.com/backnotprop/plannotator) ([v0.29.37](https://github.com/backnotprop/plannotator/releases/tag/v0.29.37), 1 day ago) - The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. 
 - [anchore/stereoscope](https://github.com/anchore/stereoscope) ([v0.4.3](https://github.com/anchore/stereoscope/releases/tag/v0.4.3), 1 day ago) - go library for processing container images and simulating a squash filesystem
 - [grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs) ([v0.4.3-nightly.20261216](https://github.com/grapedjuice/ytm-rs/releases/tag/v0.4.3-nightly.20261216), 1 day ago) - Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.
 - [we-promise/sure](https://github.com/we-promise/sure) ([v2026.12.15-alpha](https://github.com/we-promise/sure/releases/tag/v2026.12.15-alpha), 2 days ago) - The personal finance app for everyone (by everyone)
