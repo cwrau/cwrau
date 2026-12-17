@@ -8,14 +8,14 @@ In my free time, and often during work, I'm going to support and contribute to o
 
 #### 👷 Check out what I'm currently working on
 
-- [cwrau/aoe-plugin-wakeup](https://github.com/cwrau/aoe-plugin-wakeup) - Persistent, reboot-safe scheduled messages to Agent of Empires sessions, served as an MCP server by an aoe plugin (today)
+- [cwrau/aoe-plugin-gatekeeper](https://github.com/cwrau/aoe-plugin-gatekeeper) - AoE plugin that routes a sandboxed session's MCP servers through gatekeeper-mcp and shows its approvals in AoE (today)
 - [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) - Manage multiple Claude Code, OpenCode agents from either TUI or Web for easy access on mobile. Also supports Mistral Vibe, Codex CLI, Gemini CLI, Pi.dev, Copilot CLI, Factory Droid Coding. (today)
+- [cwrau/gatekeeper-mcp](https://github.com/cwrau/gatekeeper-mcp) - Host-side MCP server: a sandboxed coding agent commits, pushes and opens PRs without holding credentials (today)
+- [cwrau/aoe-plugin-wakeup](https://github.com/cwrau/aoe-plugin-wakeup) - Persistent, reboot-safe scheduled messages to Agent of Empires sessions, served as an MCP server by an aoe plugin (today)
 - [teutonet/teutonet-helm-charts](https://github.com/teutonet/teutonet-helm-charts) -  (1 day ago)
-- [cwrau/gatekeeper-mcp](https://github.com/cwrau/gatekeeper-mcp) - Host-side MCP server: a sandboxed coding agent commits, pushes and opens PRs without holding credentials (1 day ago)
-- [cwrau/aoe-plugin-gatekeeper](https://github.com/cwrau/aoe-plugin-gatekeeper) - AoE plugin that routes a sandboxed session's MCP servers through gatekeeper-mcp and shows its approvals in AoE (4 days ago)
 - [cwrau/capi-shell-mcp](https://github.com/cwrau/capi-shell-mcp) - MCP provider for https://aur.archlinux.org/packages/capi-shell (5 days ago)
-- [cwrau/aoe-plugin-session-cleanup](https://github.com/cwrau/aoe-plugin-session-cleanup) - Agent of Empires plugin: cleans a trashed or deleted session's worktree (build artifacts etc.) per project path list (5 days ago)
 - [cwrau/aoe-plugin-usage-badge](https://github.com/cwrau/aoe-plugin-usage-badge) - Agent of Empires plugin: Claude Code usage limits in the status bar, plus each session's estimated share in its composer (5 days ago)
+- [cwrau/aoe-plugin-session-cleanup](https://github.com/cwrau/aoe-plugin-session-cleanup) - Agent of Empires plugin: cleans a trashed or deleted session's worktree (build artifacts etc.) per project path list (5 days ago)
 - [cwrau/aoe-plugin-pr-watch-mcp](https://github.com/cwrau/aoe-plugin-pr-watch-mcp) - Persistent GitHub PR / GitLab MR watcher plugin for Agent of Empires: pings your sessions on reviews, CI and merges (1 week ago)
 - [teutonet/oci-images](https://github.com/teutonet/oci-images) -  (1 week ago)
 
@@ -47,29 +47,29 @@ In my free time, and often during work, I'm going to support and contribute to o
 
 #### 🔭 Latest releases I've contributed to
 
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.6.0](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.6.0), today) - Prometheus community Helm charts
+- [k-orc/openstack-resource-controller](https://github.com/k-orc/openstack-resource-controller) ([v3.0.0-pre2](https://github.com/k-orc/openstack-resource-controller/releases/tag/v3.0.0-pre2), today) - Declarative management of OpenStack resources from Kubernetes
+- [grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs) ([v0.4.3-nightly.20261217](https://github.com/grapedjuice/ytm-rs/releases/tag/v0.4.3-nightly.20261217), today) - Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.
 - [backnotprop/plannotator](https://github.com/backnotprop/plannotator) ([v0.29.38](https://github.com/backnotprop/plannotator/releases/tag/v0.29.38), today) - The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. 
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.5.0](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.5.0), today) - Prometheus community Helm charts
 - [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) ([v1.29.0](https://github.com/agent-of-empires/agent-of-empires/releases/tag/v1.29.0), 1 day ago) - Manage multiple Claude Code, OpenCode agents from either TUI or Web for easy access on mobile. Also supports Mistral Vibe, Codex CLI, Gemini CLI, Pi.dev, Copilot CLI, Factory Droid Coding.
 - [anchore/stereoscope](https://github.com/anchore/stereoscope) ([v0.4.3](https://github.com/anchore/stereoscope/releases/tag/v0.4.3), 1 day ago) - go library for processing container images and simulating a squash filesystem
-- [grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs) ([v0.4.3-nightly.20261216](https://github.com/grapedjuice/ytm-rs/releases/tag/v0.4.3-nightly.20261216), 1 day ago) - Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.
 - [we-promise/sure](https://github.com/we-promise/sure) ([v2026.12.15-alpha](https://github.com/we-promise/sure/releases/tag/v2026.12.15-alpha), 2 days ago) - The personal finance app for everyone (by everyone)
 - [cwrau/aoe-plugin-session-cleanup](https://github.com/cwrau/aoe-plugin-session-cleanup) ([v0.1.1](https://github.com/cwrau/aoe-plugin-session-cleanup/releases/tag/v0.1.1), 5 days ago) - Agent of Empires plugin: cleans a trashed or deleted session's worktree (build artifacts etc.) per project path list
 - [fluxcd/helm-controller](https://github.com/fluxcd/helm-controller) ([v1.7.3](https://github.com/fluxcd/helm-controller/releases/tag/v1.7.3), 1 week ago) - The GitOps Toolkit Helm reconciler, for declarative Helming
 - [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) ([v0.13.0](https://github.com/DeusData/codebase-memory-mcp/releases/tag/v0.13.0), 1 week ago) - Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.
-- [teutonet/oci-images](https://github.com/teutonet/oci-images) ([gnupg-v1.0.0](https://github.com/teutonet/oci-images/releases/tag/gnupg-v1.0.0), 1 week ago) - 
 
 #### 🔨 My recent Pull Requests
 
-- [feat(acp): prefer the first free failover account](https://github.com/agent-of-empires/agent-of-empires/pull/7109) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (1 day ago)
-- [fix(status): clear Running when a hookless tmux pane dies](https://github.com/agent-of-empires/agent-of-empires/pull/7105) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (1 day ago)
-- [feat(policy): add the per-session sandboxed fact](https://github.com/cwrau/gatekeeper-mcp/pull/10) on [cwrau/gatekeeper-mcp](https://github.com/cwrau/gatekeeper-mcp) (1 day ago)
-- [feat(relay): capture local browser logins for the browser login relay](https://github.com/cwrau/gatekeeper-mcp/pull/9) on [cwrau/gatekeeper-mcp](https://github.com/cwrau/gatekeeper-mcp) (1 day ago)
-- [feat(web): lay out nested tool payload objects card by card](https://github.com/agent-of-empires/agent-of-empires/pull/7100) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (1 day ago)
-- [ci: add CODEOWNERS requesting the k8s team on every PR](https://github.com/teutonet/oci-registry/pull/2) on [teutonet/oci-registry](https://github.com/teutonet/oci-registry) (1 day ago)
-- [fix(ci): disable testcontainers reaper for test-compat](https://github.com/teutonet/cluster-api-provider-hosted-control-plane/pull/362) on [teutonet/cluster-api-provider-hosted-control-plane](https://github.com/teutonet/cluster-api-provider-hosted-control-plane) (1 day ago)
-- [feat: show the next wakeup time on the session row badge](https://github.com/cwrau/aoe-plugin-wakeup/pull/6) on [cwrau/aoe-plugin-wakeup](https://github.com/cwrau/aoe-plugin-wakeup) (1 day ago)
-- [fix!: require plugin API 46, where the host's plugin prompt now lives](https://github.com/cwrau/aoe-plugin-wakeup/pull/5) on [cwrau/aoe-plugin-wakeup](https://github.com/cwrau/aoe-plugin-wakeup) (1 day ago)
-- [feat(web): give every tool input and output field its own card](https://github.com/agent-of-empires/agent-of-empires/pull/7078) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (2 days ago)
+- [feat: register every aoe session with gatekeeper, host sessions included](https://github.com/cwrau/aoe-plugin-gatekeeper/pull/14) on [cwrau/aoe-plugin-gatekeeper](https://github.com/cwrau/aoe-plugin-gatekeeper) (today)
+- [feat(signing): pinentry wrapper, card and PIN human actions, gpg bound and card unlock](https://github.com/cwrau/gatekeeper-mcp/pull/19) on [cwrau/gatekeeper-mcp](https://github.com/cwrau/gatekeeper-mcp) (today)
+- [feat(android): return to the app after a caught login and notify only failures](https://github.com/cwrau/gatekeeper-mcp/pull/18) on [cwrau/gatekeeper-mcp](https://github.com/cwrau/gatekeeper-mcp) (today)
+- [feat(devices): let the phone app notify logins instead of notify_command](https://github.com/cwrau/gatekeeper-mcp/pull/17) on [cwrau/gatekeeper-mcp](https://github.com/cwrau/gatekeeper-mcp) (today)
+- [feat(android): enroll by typed gk1 code without scanning](https://github.com/cwrau/gatekeeper-mcp/pull/16) on [cwrau/gatekeeper-mcp](https://github.com/cwrau/gatekeeper-mcp) (today)
+- [fix(server): close the live socket with 1013 when capture is lost](https://github.com/agent-of-empires/agent-of-empires/pull/7267) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (today)
+- [fix(relay): keep stale login links useful and stop re-notifying restarted logins](https://github.com/cwrau/gatekeeper-mcp/pull/15) on [cwrau/gatekeeper-mcp](https://github.com/cwrau/gatekeeper-mcp) (today)
+- [feat(android): signed release build from a keystore outside the repo](https://github.com/cwrau/gatekeeper-mcp/pull/14) on [cwrau/gatekeeper-mcp](https://github.com/cwrau/gatekeeper-mcp) (today)
+- [fix(android): restart polling after re-enroll or forget](https://github.com/cwrau/gatekeeper-mcp/pull/13) on [cwrau/gatekeeper-mcp](https://github.com/cwrau/gatekeeper-mcp) (today)
+- [feat(relay): device API and phone app for the browser login relay](https://github.com/cwrau/gatekeeper-mcp/pull/12) on [cwrau/gatekeeper-mcp](https://github.com/cwrau/gatekeeper-mcp) (today)
 
 #### 📓 Gists I wrote
 
