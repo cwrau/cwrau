@@ -47,10 +47,10 @@ In my free time, and often during work, I'm going to support and contribute to o
 
 #### 🔭 Latest releases I've contributed to
 
+- [backnotprop/plannotator](https://github.com/backnotprop/plannotator) ([v0.29.42](https://github.com/backnotprop/plannotator/releases/tag/v0.29.42), today) - The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. 
 - [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.6.0](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.6.0), today) - Prometheus community Helm charts
 - [k-orc/openstack-resource-controller](https://github.com/k-orc/openstack-resource-controller) ([v3.0.0-pre2](https://github.com/k-orc/openstack-resource-controller/releases/tag/v3.0.0-pre2), today) - Declarative management of OpenStack resources from Kubernetes
 - [grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs) ([v0.4.3-nightly.20261217](https://github.com/grapedjuice/ytm-rs/releases/tag/v0.4.3-nightly.20261217), today) - Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.
-- [backnotprop/plannotator](https://github.com/backnotprop/plannotator) ([v0.29.38](https://github.com/backnotprop/plannotator/releases/tag/v0.29.38), today) - The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. 
 - [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) ([v1.29.0](https://github.com/agent-of-empires/agent-of-empires/releases/tag/v1.29.0), 1 day ago) - Manage multiple Claude Code, OpenCode agents from either TUI or Web for easy access on mobile. Also supports Mistral Vibe, Codex CLI, Gemini CLI, Pi.dev, Copilot CLI, Factory Droid Coding.
 - [anchore/stereoscope](https://github.com/anchore/stereoscope) ([v0.4.3](https://github.com/anchore/stereoscope/releases/tag/v0.4.3), 1 day ago) - go library for processing container images and simulating a squash filesystem
 - [we-promise/sure](https://github.com/we-promise/sure) ([v2026.12.15-alpha](https://github.com/we-promise/sure/releases/tag/v2026.12.15-alpha), 2 days ago) - The personal finance app for everyone (by everyone)
@@ -60,6 +60,7 @@ In my free time, and often during work, I'm going to support and contribute to o
 
 #### 🔨 My recent Pull Requests
 
+- [feat: revoke an aoe session's gatekeeper registration when the session is trashed or deleted](https://github.com/cwrau/aoe-plugin-gatekeeper/pull/15) on [cwrau/aoe-plugin-gatekeeper](https://github.com/cwrau/aoe-plugin-gatekeeper) (today)
 - [feat: register every aoe session with gatekeeper, host sessions included](https://github.com/cwrau/aoe-plugin-gatekeeper/pull/14) on [cwrau/aoe-plugin-gatekeeper](https://github.com/cwrau/aoe-plugin-gatekeeper) (today)
 - [feat(signing): pinentry wrapper, card and PIN human actions, gpg bound and card unlock](https://github.com/cwrau/gatekeeper-mcp/pull/19) on [cwrau/gatekeeper-mcp](https://github.com/cwrau/gatekeeper-mcp) (today)
 - [feat(android): return to the app after a caught login and notify only failures](https://github.com/cwrau/gatekeeper-mcp/pull/18) on [cwrau/gatekeeper-mcp](https://github.com/cwrau/gatekeeper-mcp) (today)
@@ -69,7 +70,6 @@ In my free time, and often during work, I'm going to support and contribute to o
 - [fix(relay): keep stale login links useful and stop re-notifying restarted logins](https://github.com/cwrau/gatekeeper-mcp/pull/15) on [cwrau/gatekeeper-mcp](https://github.com/cwrau/gatekeeper-mcp) (today)
 - [feat(android): signed release build from a keystore outside the repo](https://github.com/cwrau/gatekeeper-mcp/pull/14) on [cwrau/gatekeeper-mcp](https://github.com/cwrau/gatekeeper-mcp) (today)
 - [fix(android): restart polling after re-enroll or forget](https://github.com/cwrau/gatekeeper-mcp/pull/13) on [cwrau/gatekeeper-mcp](https://github.com/cwrau/gatekeeper-mcp) (today)
-- [feat(relay): device API and phone app for the browser login relay](https://github.com/cwrau/gatekeeper-mcp/pull/12) on [cwrau/gatekeeper-mcp](https://github.com/cwrau/gatekeeper-mcp) (today)
 
 #### 📓 Gists I wrote
 
