@@ -8,15 +8,15 @@ In my free time, and often during work, I'm going to support and contribute to o
 
 #### 👷 Check out what I'm currently working on
 
-- [cwrau/aoe-plugin-gatekeeper](https://github.com/cwrau/aoe-plugin-gatekeeper) - AoE plugin that routes a sandboxed session's MCP servers through gatekeeper-mcp and shows its approvals in AoE (today)
 - [cwrau/gatekeeper-mcp](https://github.com/cwrau/gatekeeper-mcp) - Host-side MCP server: a sandboxed coding agent commits, pushes and opens PRs without holding credentials (today)
 - [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) - Manage multiple Claude Code, OpenCode agents from either TUI or Web for easy access on mobile. Also supports Mistral Vibe, Codex CLI, Gemini CLI, Pi.dev, Copilot CLI, Factory Droid Coding. (today)
-- [cwrau/aoe-plugin-pr-watch-mcp](https://github.com/cwrau/aoe-plugin-pr-watch-mcp) - Persistent GitHub PR / GitLab MR watcher plugin for Agent of Empires: pings your sessions on reviews, CI and merges (1 day ago)
+- [cwrau/aoe-plugin-gatekeeper](https://github.com/cwrau/aoe-plugin-gatekeeper) - AoE plugin that routes a sandboxed session's MCP servers through gatekeeper-mcp and shows its approvals in AoE (today)
 - [cwrau/aoe-plugin-wakeup](https://github.com/cwrau/aoe-plugin-wakeup) - Persistent, reboot-safe scheduled messages to Agent of Empires sessions, served as an MCP server by an aoe plugin (1 day ago)
+- [cwrau/aoe-plugin-pr-watch-mcp](https://github.com/cwrau/aoe-plugin-pr-watch-mcp) - Persistent GitHub PR / GitLab MR watcher plugin for Agent of Empires: pings your sessions on reviews, CI and merges (1 day ago)
 - [teutonet/teutonet-helm-charts](https://github.com/teutonet/teutonet-helm-charts) -  (2 days ago)
 - [cwrau/capi-shell-mcp](https://github.com/cwrau/capi-shell-mcp) - MCP provider for https://aur.archlinux.org/packages/capi-shell (6 days ago)
-- [cwrau/aoe-plugin-usage-badge](https://github.com/cwrau/aoe-plugin-usage-badge) - Agent of Empires plugin: Claude Code usage limits in the status bar, plus each session's estimated share in its composer (6 days ago)
 - [cwrau/aoe-plugin-session-cleanup](https://github.com/cwrau/aoe-plugin-session-cleanup) - Agent of Empires plugin: cleans a trashed or deleted session's worktree (build artifacts etc.) per project path list (6 days ago)
+- [cwrau/aoe-plugin-usage-badge](https://github.com/cwrau/aoe-plugin-usage-badge) - Agent of Empires plugin: Claude Code usage limits in the status bar, plus each session's estimated share in its composer (6 days ago)
 - [teutonet/oci-images](https://github.com/teutonet/oci-images) -  (1 week ago)
 
 #### 🌱 My latest projects
