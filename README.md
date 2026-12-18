@@ -9,8 +9,8 @@ In my free time, and often during work, I'm going to support and contribute to o
 #### 👷 Check out what I'm currently working on
 
 - [cwrau/aoe-plugin-gatekeeper](https://github.com/cwrau/aoe-plugin-gatekeeper) - AoE plugin that routes a sandboxed session's MCP servers through gatekeeper-mcp and shows its approvals in AoE (today)
-- [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) - Manage multiple Claude Code, OpenCode agents from either TUI or Web for easy access on mobile. Also supports Mistral Vibe, Codex CLI, Gemini CLI, Pi.dev, Copilot CLI, Factory Droid Coding. (today)
 - [cwrau/gatekeeper-mcp](https://github.com/cwrau/gatekeeper-mcp) - Host-side MCP server: a sandboxed coding agent commits, pushes and opens PRs without holding credentials (today)
+- [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) - Manage multiple Claude Code, OpenCode agents from either TUI or Web for easy access on mobile. Also supports Mistral Vibe, Codex CLI, Gemini CLI, Pi.dev, Copilot CLI, Factory Droid Coding. (today)
 - [cwrau/aoe-plugin-pr-watch-mcp](https://github.com/cwrau/aoe-plugin-pr-watch-mcp) - Persistent GitHub PR / GitLab MR watcher plugin for Agent of Empires: pings your sessions on reviews, CI and merges (1 day ago)
 - [cwrau/aoe-plugin-wakeup](https://github.com/cwrau/aoe-plugin-wakeup) - Persistent, reboot-safe scheduled messages to Agent of Empires sessions, served as an MCP server by an aoe plugin (1 day ago)
 - [teutonet/teutonet-helm-charts](https://github.com/teutonet/teutonet-helm-charts) -  (2 days ago)
@@ -47,11 +47,11 @@ In my free time, and often during work, I'm going to support and contribute to o
 
 #### 🔭 Latest releases I've contributed to
 
-- [backnotprop/plannotator](https://github.com/backnotprop/plannotator) ([v0.29.44](https://github.com/backnotprop/plannotator/releases/tag/v0.29.44), 1 day ago) - The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. 
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.7.0](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.7.0), 1 day ago) - Prometheus community Helm charts
+- [backnotprop/plannotator](https://github.com/backnotprop/plannotator) ([v0.29.45](https://github.com/backnotprop/plannotator/releases/tag/v0.29.45), today) - The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. 
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([alertmanager-snmp-notifier-2.3.1](https://github.com/prometheus-community/helm-charts/releases/tag/alertmanager-snmp-notifier-2.3.1), today) - Prometheus community Helm charts
+- [grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs) ([v0.4.3-nightly.20261217.2](https://github.com/grapedjuice/ytm-rs/releases/tag/v0.4.3-nightly.20261217.2), today) - Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.
 - [telepresenceio/telepresence](https://github.com/telepresenceio/telepresence) ([v2.35.0](https://github.com/telepresenceio/telepresence/releases/tag/v2.35.0), 1 day ago) - Local development against a remote Kubernetes or OpenShift cluster
 - [k-orc/openstack-resource-controller](https://github.com/k-orc/openstack-resource-controller) ([v3.0.0-pre2](https://github.com/k-orc/openstack-resource-controller/releases/tag/v3.0.0-pre2), 1 day ago) - Declarative management of OpenStack resources from Kubernetes
-- [grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs) ([v0.4.3-nightly.20261217](https://github.com/grapedjuice/ytm-rs/releases/tag/v0.4.3-nightly.20261217), 1 day ago) - Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.
 - [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) ([v1.29.0](https://github.com/agent-of-empires/agent-of-empires/releases/tag/v1.29.0), 2 days ago) - Manage multiple Claude Code, OpenCode agents from either TUI or Web for easy access on mobile. Also supports Mistral Vibe, Codex CLI, Gemini CLI, Pi.dev, Copilot CLI, Factory Droid Coding.
 - [anchore/stereoscope](https://github.com/anchore/stereoscope) ([v0.4.3](https://github.com/anchore/stereoscope/releases/tag/v0.4.3), 2 days ago) - go library for processing container images and simulating a squash filesystem
 - [we-promise/sure](https://github.com/we-promise/sure) ([v2026.12.15-alpha](https://github.com/we-promise/sure/releases/tag/v2026.12.15-alpha), 3 days ago) - The personal finance app for everyone (by everyone)
