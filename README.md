@@ -47,7 +47,7 @@ In my free time, and often during work, I'm going to support and contribute to o
 
 #### 🔭 Latest releases I've contributed to
 
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.9.0](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.9.0), today) - Prometheus community Helm charts
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.9.1](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.9.1), today) - Prometheus community Helm charts
 - [grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs) ([v0.4.3-nightly.20261219](https://github.com/grapedjuice/ytm-rs/releases/tag/v0.4.3-nightly.20261219), today) - Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.
 - [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) ([nightly-20261219](https://github.com/agent-of-empires/agent-of-empires/releases/tag/nightly-20261219), today) - Manage multiple Claude Code, OpenCode agents from either TUI or Web for easy access on mobile. Also supports Mistral Vibe, Codex CLI, Gemini CLI, Pi.dev, Copilot CLI, Factory Droid Coding.
 - [backnotprop/plannotator](https://github.com/backnotprop/plannotator) ([v0.29.47](https://github.com/backnotprop/plannotator/releases/tag/v0.29.47), today) - The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review, decision inbox, share with team, and send all feedback to agents with one click. 
