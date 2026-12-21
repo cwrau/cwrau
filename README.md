@@ -47,11 +47,11 @@ In my free time, and often during work, I'm going to support and contribute to o
 
 #### 🔭 Latest releases I've contributed to
 
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-nginx-exporter-2.0.2](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-nginx-exporter-2.0.2), today) - Prometheus community Helm charts
+- [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) ([nightly-20261221](https://github.com/agent-of-empires/agent-of-empires/releases/tag/nightly-20261221), today) - Manage multiple Claude Code, OpenCode agents from either TUI or Web for easy access on mobile. Also supports Mistral Vibe, Codex CLI, Gemini CLI, Pi.dev, Copilot CLI, Factory Droid Coding.
 - [backnotprop/plannotator](https://github.com/backnotprop/plannotator) ([v0.29.49](https://github.com/backnotprop/plannotator/releases/tag/v0.29.49), today) - The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review, decision inbox, share with team, and send all feedback to agents with one click. 
 - [OT-CONTAINER-KIT/redis-operator](https://github.com/OT-CONTAINER-KIT/redis-operator) ([v0.28.1](https://github.com/OT-CONTAINER-KIT/redis-operator/releases/tag/v0.28.1), today) - A golang based redis operator that will make/oversee Redis standalone/cluster/replication/ sentinel mode setup on top of the Kubernetes.
 - [grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs) ([v0.5.0](https://github.com/grapedjuice/ytm-rs/releases/tag/v0.5.0), today) - Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.
-- [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) ([nightly-20261220](https://github.com/agent-of-empires/agent-of-empires/releases/tag/nightly-20261220), 1 day ago) - Manage multiple Claude Code, OpenCode agents from either TUI or Web for easy access on mobile. Also supports Mistral Vibe, Codex CLI, Gemini CLI, Pi.dev, Copilot CLI, Factory Droid Coding.
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.9.1](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.9.1), 2 days ago) - Prometheus community Helm charts
 - [telepresenceio/telepresence](https://github.com/telepresenceio/telepresence) ([v2.35.0](https://github.com/telepresenceio/telepresence/releases/tag/v2.35.0), 4 days ago) - Local development against a remote Kubernetes or OpenShift cluster
 - [k-orc/openstack-resource-controller](https://github.com/k-orc/openstack-resource-controller) ([v3.0.0-pre2](https://github.com/k-orc/openstack-resource-controller/releases/tag/v3.0.0-pre2), 4 days ago) - Declarative management of OpenStack resources from Kubernetes
 - [anchore/stereoscope](https://github.com/anchore/stereoscope) ([v0.4.3](https://github.com/anchore/stereoscope/releases/tag/v0.4.3), 5 days ago) - go library for processing container images and simulating a squash filesystem
@@ -60,6 +60,7 @@ In my free time, and often during work, I'm going to support and contribute to o
 
 #### 🔨 My recent Pull Requests
 
+- [feat(acp): say when no other failover account is free](https://github.com/agent-of-empires/agent-of-empires/pull/7757) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (today)
 - [test(tui): point the extension answer test's form at a temp dir](https://github.com/agent-of-empires/agent-of-empires/pull/7324) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (4 days ago)
 - [feat: revoke an aoe session's gatekeeper registration when the session is trashed or deleted](https://github.com/cwrau/aoe-plugin-gatekeeper/pull/15) on [cwrau/aoe-plugin-gatekeeper](https://github.com/cwrau/aoe-plugin-gatekeeper) (4 days ago)
 - [feat: register every aoe session with gatekeeper, host sessions included](https://github.com/cwrau/aoe-plugin-gatekeeper/pull/14) on [cwrau/aoe-plugin-gatekeeper](https://github.com/cwrau/aoe-plugin-gatekeeper) (4 days ago)
@@ -69,7 +70,6 @@ In my free time, and often during work, I'm going to support and contribute to o
 - [feat(android): enroll by typed gk1 code without scanning](https://github.com/cwrau/gatekeeper-mcp/pull/16) on [cwrau/gatekeeper-mcp](https://github.com/cwrau/gatekeeper-mcp) (4 days ago)
 - [fix(server): close the live socket with 1013 when capture is lost](https://github.com/agent-of-empires/agent-of-empires/pull/7267) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (4 days ago)
 - [fix(relay): keep stale login links useful and stop re-notifying restarted logins](https://github.com/cwrau/gatekeeper-mcp/pull/15) on [cwrau/gatekeeper-mcp](https://github.com/cwrau/gatekeeper-mcp) (4 days ago)
-- [feat(android): signed release build from a keystore outside the repo](https://github.com/cwrau/gatekeeper-mcp/pull/14) on [cwrau/gatekeeper-mcp](https://github.com/cwrau/gatekeeper-mcp) (4 days ago)
 
 #### 📓 Gists I wrote
 
