@@ -47,19 +47,20 @@ In my free time, and often during work, I'm going to support and contribute to o
 
 #### 🔭 Latest releases I've contributed to
 
-- [backnotprop/plannotator](https://github.com/backnotprop/plannotator) ([v0.29.54](https://github.com/backnotprop/plannotator/releases/tag/v0.29.54), today) - The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review, decision inbox, share with team, and send all feedback to agents with one click. 
-- [grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs) ([v0.5.1-nightly.20261224](https://github.com/grapedjuice/ytm-rs/releases/tag/v0.5.1-nightly.20261224), 1 day ago) - Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.9.5](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.9.5), 2 days ago) - Prometheus community Helm charts
+- [backnotprop/plannotator](https://github.com/backnotprop/plannotator) ([v0.29.55-rc.4](https://github.com/backnotprop/plannotator/releases/tag/v0.29.55-rc.4), today) - The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review, decision inbox, share with team, and send all feedback to agents with one click. 
+- [Altinity/clickhouse-operator](https://github.com/Altinity/clickhouse-operator) ([release-0.28.1](https://github.com/Altinity/clickhouse-operator/releases/tag/release-0.28.1), today) - Altinity Kubernetes Operator for ClickHouse creates, configures and manages ClickHouse® clusters running on Kubernetes
+- [grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs) ([v0.5.1-nightly.20261225](https://github.com/grapedjuice/ytm-rs/releases/tag/v0.5.1-nightly.20261225), today) - Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-operator-admission-webhook-0.50.2](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-operator-admission-webhook-0.50.2), today) - Prometheus community Helm charts
+- [telepresenceio/telepresence](https://github.com/telepresenceio/telepresence) ([v2.35.1](https://github.com/telepresenceio/telepresence/releases/tag/v2.35.1), today) - Local development against a remote Kubernetes or OpenShift cluster
 - [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) ([v1.31.0](https://github.com/agent-of-empires/agent-of-empires/releases/tag/v1.31.0), 2 days ago) - Manage multiple Claude Code, OpenCode agents from either TUI or Web for easy access on mobile. Also supports Mistral Vibe, Codex CLI, Gemini CLI, Pi.dev, Copilot CLI, Factory Droid Coding.
 - [we-promise/sure](https://github.com/we-promise/sure) ([v2026.12.22-alpha](https://github.com/we-promise/sure/releases/tag/v2026.12.22-alpha), 2 days ago) - The personal finance app for everyone (by everyone)
 - [OT-CONTAINER-KIT/redis-operator](https://github.com/OT-CONTAINER-KIT/redis-operator) ([v0.28.1](https://github.com/OT-CONTAINER-KIT/redis-operator/releases/tag/v0.28.1), 4 days ago) - A golang based redis operator that will make/oversee Redis standalone/cluster/replication/ sentinel mode setup on top of the Kubernetes.
-- [telepresenceio/telepresence](https://github.com/telepresenceio/telepresence) ([v2.35.0](https://github.com/telepresenceio/telepresence/releases/tag/v2.35.0), 1 week ago) - Local development against a remote Kubernetes or OpenShift cluster
 - [k-orc/openstack-resource-controller](https://github.com/k-orc/openstack-resource-controller) ([v3.0.0-pre2](https://github.com/k-orc/openstack-resource-controller/releases/tag/v3.0.0-pre2), 1 week ago) - Declarative management of OpenStack resources from Kubernetes
 - [anchore/stereoscope](https://github.com/anchore/stereoscope) ([v0.4.3](https://github.com/anchore/stereoscope/releases/tag/v0.4.3), 1 week ago) - go library for processing container images and simulating a squash filesystem
-- [cwrau/aoe-plugin-session-cleanup](https://github.com/cwrau/aoe-plugin-session-cleanup) ([v0.1.1](https://github.com/cwrau/aoe-plugin-session-cleanup/releases/tag/v0.1.1), 1 week ago) - Agent of Empires plugin: cleans a trashed or deleted session's worktree (build artifacts etc.) per project path list
 
 #### 🔨 My recent Pull Requests
 
+- [fix(web): keep another tab's staged files when sending](https://github.com/agent-of-empires/agent-of-empires/pull/7981) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (today)
 - [fix(acp): require a version lease to lock the file at its path](https://github.com/agent-of-empires/agent-of-empires/pull/7957) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (1 day ago)
 - [feat(mcp): switch single MCP tools and read or write groups on or off](https://github.com/agent-of-empires/agent-of-empires/pull/7933) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (2 days ago)
 - [feat(plugin-api): check a session's reach with sessions.reach.check](https://github.com/agent-of-empires/agent-of-empires/pull/7932) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (2 days ago)
@@ -69,7 +70,6 @@ In my free time, and often during work, I'm going to support and contribute to o
 - [feat(mcp): wake a session when watched sessions enter a status](https://github.com/agent-of-empires/agent-of-empires/pull/7889) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (2 days ago)
 - [fix(migrations): report every pending sandbox isolation so aoe migrate exits nonzero](https://github.com/agent-of-empires/agent-of-empires/pull/7811) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (3 days ago)
 - [feat(acp): say when no other failover account is free](https://github.com/agent-of-empires/agent-of-empires/pull/7757) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (4 days ago)
-- [test(tui): point the extension answer test's form at a temp dir](https://github.com/agent-of-empires/agent-of-empires/pull/7324) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (1 week ago)
 
 #### 📓 Gists I wrote
 
