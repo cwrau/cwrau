@@ -47,8 +47,8 @@ In my free time, and often during work, I'm going to support and contribute to o
 
 #### 🔭 Latest releases I've contributed to
 
+- [backnotprop/plannotator](https://github.com/backnotprop/plannotator) ([v0.29.56](https://github.com/backnotprop/plannotator/releases/tag/v0.29.56), today) - The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review, decision inbox, share with team, and send all feedback to agents with one click. 
 - [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-postgres-exporter-8.4.1](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-postgres-exporter-8.4.1), 1 day ago) - Prometheus community Helm charts
-- [backnotprop/plannotator](https://github.com/backnotprop/plannotator) ([v0.29.55](https://github.com/backnotprop/plannotator/releases/tag/v0.29.55), 1 day ago) - The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review, decision inbox, share with team, and send all feedback to agents with one click. 
 - [Altinity/clickhouse-operator](https://github.com/Altinity/clickhouse-operator) ([release-0.28.1](https://github.com/Altinity/clickhouse-operator/releases/tag/release-0.28.1), 1 day ago) - Altinity Kubernetes Operator for ClickHouse creates, configures and manages ClickHouse® clusters running on Kubernetes
 - [grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs) ([v0.5.1-nightly.20261225](https://github.com/grapedjuice/ytm-rs/releases/tag/v0.5.1-nightly.20261225), 1 day ago) - Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.
 - [telepresenceio/telepresence](https://github.com/telepresenceio/telepresence) ([v2.35.1](https://github.com/telepresenceio/telepresence/releases/tag/v2.35.1), 1 day ago) - Local development against a remote Kubernetes or OpenShift cluster
