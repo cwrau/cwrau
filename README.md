@@ -9,7 +9,7 @@ In my free time, and often during work, I'm going to support and contribute to o
 #### 👷 Check out what I'm currently working on
 
 - [cwrau/gatekeeper-mcp](https://github.com/cwrau/gatekeeper-mcp) - Host-side MCP server: a sandboxed coding agent commits, pushes and opens PRs without holding credentials (today)
-- [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) - Manage multiple Claude Code, OpenCode agents from either TUI or Web for easy access on mobile. Also supports Mistral Vibe, Codex CLI, Gemini CLI, Pi.dev, Copilot CLI, Factory Droid Coding. (1 day ago)
+- [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) - Manage multiple Claude Code, OpenCode agents from either TUI or Web for easy access on mobile. Also supports Mistral Vibe, Codex CLI, Gemini CLI, Pi.dev, Copilot CLI, Factory Droid Coding. (today)
 - [cwrau/aoe-plugin-gatekeeper](https://github.com/cwrau/aoe-plugin-gatekeeper) - AoE plugin that routes a sandboxed session's MCP servers through gatekeeper-mcp and shows its approvals in AoE (1 week ago)
 - [cwrau/aoe-plugin-wakeup](https://github.com/cwrau/aoe-plugin-wakeup) - Persistent, reboot-safe scheduled messages to Agent of Empires sessions, served as an MCP server by an aoe plugin (1 week ago)
 - [cwrau/aoe-plugin-pr-watch-mcp](https://github.com/cwrau/aoe-plugin-pr-watch-mcp) - Persistent GitHub PR / GitLab MR watcher plugin for Agent of Empires: pings your sessions on reviews, CI and merges (1 week ago)
@@ -47,10 +47,10 @@ In my free time, and often during work, I'm going to support and contribute to o
 
 #### 🔭 Latest releases I've contributed to
 
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.11.1](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.11.1), today) - Prometheus community Helm charts
+- [backnotprop/plannotator](https://github.com/backnotprop/plannotator) ([v0.29.60](https://github.com/backnotprop/plannotator/releases/tag/v0.29.60), today) - The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review, decision inbox, share with team, and send all feedback to agents with one click. 
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-31.3.4](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-31.3.4), today) - Prometheus community Helm charts
+- [grapedjuice/aeri](https://github.com/grapedjuice/aeri) ([v0.5.2-nightly.20261228](https://github.com/grapedjuice/aeri/releases/tag/v0.5.2-nightly.20261228), today) - Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.
 - [we-promise/sure](https://github.com/we-promise/sure) ([v2026.12.31-rc.1](https://github.com/we-promise/sure/releases/tag/v2026.12.31-rc.1), today) - The personal finance app for everyone (by everyone)
-- [backnotprop/plannotator](https://github.com/backnotprop/plannotator) ([v0.29.58](https://github.com/backnotprop/plannotator/releases/tag/v0.29.58), 1 day ago) - The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review, decision inbox, share with team, and send all feedback to agents with one click. 
-- [grapedjuice/aeri](https://github.com/grapedjuice/aeri) ([v0.5.2-nightly.20261227](https://github.com/grapedjuice/aeri/releases/tag/v0.5.2-nightly.20261227), 1 day ago) - Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.
 - [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) ([nightly-20261227](https://github.com/agent-of-empires/agent-of-empires/releases/tag/nightly-20261227), 1 day ago) - Manage multiple Claude Code, OpenCode agents from either TUI or Web for easy access on mobile. Also supports Mistral Vibe, Codex CLI, Gemini CLI, Pi.dev, Copilot CLI, Factory Droid Coding.
 - [Altinity/clickhouse-operator](https://github.com/Altinity/clickhouse-operator) ([release-0.28.1](https://github.com/Altinity/clickhouse-operator/releases/tag/release-0.28.1), 3 days ago) - Altinity Kubernetes Operator for ClickHouse creates, configures and manages ClickHouse® clusters running on Kubernetes
 - [telepresenceio/telepresence](https://github.com/telepresenceio/telepresence) ([v2.35.1](https://github.com/telepresenceio/telepresence/releases/tag/v2.35.1), 3 days ago) - Local development against a remote Kubernetes or OpenShift cluster
@@ -60,6 +60,7 @@ In my free time, and often during work, I'm going to support and contribute to o
 
 #### 🔨 My recent Pull Requests
 
+- [fix(base-cluster): keep the client IP behind OVN load balancers](https://github.com/teutonet/teutonet-helm-charts/pull/2702) on [teutonet/teutonet-helm-charts](https://github.com/teutonet/teutonet-helm-charts) (today)
 - [fix(acp): launch a resumed session with the tool its row has now](https://github.com/agent-of-empires/agent-of-empires/pull/8290) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (today)
 - [fix(web): name an unknown Agent "the Agent" in the sign-in banner](https://github.com/agent-of-empires/agent-of-empires/pull/8218) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (1 day ago)
 - [fix(web): keep another tab's staged files when sending](https://github.com/agent-of-empires/agent-of-empires/pull/7981) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (3 days ago)
@@ -69,7 +70,6 @@ In my free time, and often during work, I'm going to support and contribute to o
 - [feat(plugin-api): add a live session status snapshot](https://github.com/agent-of-empires/agent-of-empires/pull/7931) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (5 days ago)
 - [feat(mcp): restart idle sessions when their MCP settings change](https://github.com/agent-of-empires/agent-of-empires/pull/7915) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (5 days ago)
 - [fix(server): retry the clear of a refused queued prompt instead of rejecting it again](https://github.com/agent-of-empires/agent-of-empires/pull/7890) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (5 days ago)
-- [feat(mcp): wake a session when watched sessions enter a status](https://github.com/agent-of-empires/agent-of-empires/pull/7889) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (5 days ago)
 
 #### 📓 Gists I wrote
 
