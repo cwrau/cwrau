@@ -47,8 +47,9 @@ In my free time, and often during work, I'm going to support and contribute to o
 
 #### 🔭 Latest releases I've contributed to
 
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-windows-exporter-0.14.3](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-windows-exporter-0.14.3), today) - Prometheus community Helm charts
+- [homeport/dyff](https://github.com/homeport/dyff) ([v1.13.0](https://github.com/homeport/dyff/releases/tag/v1.13.0), today) - /ˈdʏf/ - diff tool for YAML files, and sometimes JSON
 - [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) ([v1.32.0](https://github.com/agent-of-empires/agent-of-empires/releases/tag/v1.32.0), today) - Manage multiple Claude Code, OpenCode agents from either TUI or Web for easy access on mobile. Also supports Mistral Vibe, Codex CLI, Gemini CLI, Pi.dev, Copilot CLI, Factory Droid Coding.
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([kube-prometheus-stack-96.14.0](https://github.com/prometheus-community/helm-charts/releases/tag/kube-prometheus-stack-96.14.0), today) - Prometheus community Helm charts
 - [grapedjuice/aeri](https://github.com/grapedjuice/aeri) ([v0.5.2](https://github.com/grapedjuice/aeri/releases/tag/v0.5.2), today) - Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.
 - [backnotprop/plannotator](https://github.com/backnotprop/plannotator) ([v0.29.63](https://github.com/backnotprop/plannotator/releases/tag/v0.29.63), today) - The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review, decision inbox, share with team, and send all feedback to agents with one click. 
 - [we-promise/sure](https://github.com/we-promise/sure) ([v2026.12.31-rc.3](https://github.com/we-promise/sure/releases/tag/v2026.12.31-rc.3), 1 day ago) - The personal finance app for everyone (by everyone)
@@ -56,10 +57,10 @@ In my free time, and often during work, I'm going to support and contribute to o
 - [Altinity/clickhouse-operator](https://github.com/Altinity/clickhouse-operator) ([release-0.28.1](https://github.com/Altinity/clickhouse-operator/releases/tag/release-0.28.1), 5 days ago) - Altinity Kubernetes Operator for ClickHouse creates, configures and manages ClickHouse® clusters running on Kubernetes
 - [OT-CONTAINER-KIT/redis-operator](https://github.com/OT-CONTAINER-KIT/redis-operator) ([v0.28.1](https://github.com/OT-CONTAINER-KIT/redis-operator/releases/tag/v0.28.1), 1 week ago) - A golang based redis operator that will make/oversee Redis standalone/cluster/replication/ sentinel mode setup on top of the Kubernetes.
 - [k-orc/openstack-resource-controller](https://github.com/k-orc/openstack-resource-controller) ([v3.0.0-pre2](https://github.com/k-orc/openstack-resource-controller/releases/tag/v3.0.0-pre2), 1 week ago) - Declarative management of OpenStack resources from Kubernetes
-- [anchore/stereoscope](https://github.com/anchore/stereoscope) ([v0.4.3](https://github.com/anchore/stereoscope/releases/tag/v0.4.3), 2 weeks ago) - go library for processing container images and simulating a squash filesystem
 
 #### 🔨 My recent Pull Requests
 
+- [fix(server): keep disk I/O pressure out of the memory health band](https://github.com/agent-of-empires/agent-of-empires/pull/8575) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (today)
 - [fix(acp): send text attachments as text resources instead of blobs](https://github.com/agent-of-empires/agent-of-empires/pull/8449) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (1 day ago)
 - [fix(acp): keep the sign-in prompt when the proxy exits after reporting it](https://github.com/agent-of-empires/agent-of-empires/pull/8448) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (1 day ago)
 - [fix(base-cluster): keep the client IP behind OVN load balancers](https://github.com/teutonet/teutonet-helm-charts/pull/2702) on [teutonet/teutonet-helm-charts](https://github.com/teutonet/teutonet-helm-charts) (2 days ago)
@@ -69,7 +70,6 @@ In my free time, and often during work, I'm going to support and contribute to o
 - [fix(acp): require a version lease to lock the file at its path](https://github.com/agent-of-empires/agent-of-empires/pull/7957) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (6 days ago)
 - [feat(mcp): switch single MCP tools and read or write groups on or off](https://github.com/agent-of-empires/agent-of-empires/pull/7933) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (1 week ago)
 - [feat(plugin-api): check a session's reach with sessions.reach.check](https://github.com/agent-of-empires/agent-of-empires/pull/7932) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (1 week ago)
-- [feat(plugin-api): add a live session status snapshot](https://github.com/agent-of-empires/agent-of-empires/pull/7931) on [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) (1 week ago)
 
 #### 📓 Gists I wrote
 
