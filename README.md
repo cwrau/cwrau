@@ -47,7 +47,7 @@ In my free time, and often during work, I'm going to support and contribute to o
 
 #### 🔭 Latest releases I've contributed to
 
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-nginx-exporter-2.0.3](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-nginx-exporter-2.0.3), today) - Prometheus community Helm charts
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-31.4.0](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-31.4.0), today) - Prometheus community Helm charts
 - [homeport/dyff](https://github.com/homeport/dyff) ([v1.14.0](https://github.com/homeport/dyff/releases/tag/v1.14.0), today) - /ˈdʏf/ - diff tool for YAML files, and sometimes JSON
 - [grapedjuice/aeri](https://github.com/grapedjuice/aeri) ([v0.5.3-nightly.20270101](https://github.com/grapedjuice/aeri/releases/tag/v0.5.3-nightly.20270101), today) - Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.
 - [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) ([nightly-20270101](https://github.com/agent-of-empires/agent-of-empires/releases/tag/nightly-20270101), today) - Manage multiple Claude Code, OpenCode agents from either TUI or Web for easy access on mobile. Also supports Mistral Vibe, Codex CLI, Gemini CLI, Pi.dev, Copilot CLI, Factory Droid Coding.
