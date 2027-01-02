@@ -47,9 +47,9 @@ In my free time, and often during work, I'm going to support and contribute to o
 
 #### 🔭 Latest releases I've contributed to
 
-- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-31.4.0](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-31.4.0), 1 day ago) - Prometheus community Helm charts
+- [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) ([prometheus-node-exporter-6.0.2](https://github.com/prometheus-community/helm-charts/releases/tag/prometheus-node-exporter-6.0.2), today) - Prometheus community Helm charts
+- [grapedjuice/aeri](https://github.com/grapedjuice/aeri) ([v0.5.3-nightly.20270102](https://github.com/grapedjuice/aeri/releases/tag/v0.5.3-nightly.20270102), today) - Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.
 - [homeport/dyff](https://github.com/homeport/dyff) ([v1.14.0](https://github.com/homeport/dyff/releases/tag/v1.14.0), 1 day ago) - /ˈdʏf/ - diff tool for YAML files, and sometimes JSON
-- [grapedjuice/aeri](https://github.com/grapedjuice/aeri) ([v0.5.3-nightly.20270101](https://github.com/grapedjuice/aeri/releases/tag/v0.5.3-nightly.20270101), 1 day ago) - Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.
 - [agent-of-empires/agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) ([nightly-20270101](https://github.com/agent-of-empires/agent-of-empires/releases/tag/nightly-20270101), 1 day ago) - Manage multiple Claude Code, OpenCode agents from either TUI or Web for easy access on mobile. Also supports Mistral Vibe, Codex CLI, Gemini CLI, Pi.dev, Copilot CLI, Factory Droid Coding.
 - [we-promise/sure](https://github.com/we-promise/sure) ([v2027.1.1-alpha](https://github.com/we-promise/sure/releases/tag/v2027.1.1-alpha), 1 day ago) - The personal finance app for everyone (by everyone)
 - [telepresenceio/telepresence](https://github.com/telepresenceio/telepresence) ([v2.36.0](https://github.com/telepresenceio/telepresence/releases/tag/v2.36.0), 2 days ago) - Local development against a remote Kubernetes or OpenShift cluster
